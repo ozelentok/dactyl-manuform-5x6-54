@@ -1,7 +1,7 @@
 {
     "keyboard_name": "Dactyl-Manuform 5x6 54 Keys",
     "manufacturer": "ozelentok",
-    "url": "",
+    "url": "https://github.com/ozelentok/dactyl-manuform-5x6-54",
     "maintainer": "ozelentok",
     "usb": {
         "vid": "0x444D",
